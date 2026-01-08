@@ -1,0 +1,334 @@
+<!doctype html>
+
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مدثّر علی — Graphic Designer</title>
+  <meta name="description" content="Mudassir Ali — Professional Graphic Designer: pamphlets, business cards, student cards, websites, digital marketing." />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --accent1:#ffb86b; /* warm gold */
+      --accent2:#7ee7f8; /* aqua */
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.04);
+      --vip:#c084fc; /* purple VIP touch */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,var(--bg) 0%, #071226 100%);
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      direction: rtl; /* Urdu RTL */
+    }/* container */
+.wrap{max-width:1100px;margin:36px auto;padding:24px}
+
+/* header */
+header{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px
+}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{
+  width:76px;height:76px;border-radius:14px;background:linear-gradient(135deg,var(--vip),var(--accent1));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px;color:#051125;box-shadow:0 6px 24px rgba(0,0,0,0.6)
+}
+.brand h1{margin:0;font-family:'Playfair Display', serif;font-size:20px}
+.brand p{margin:0;color:var(--muted);font-size:13px}
+
+nav{display:flex;gap:12px}
+nav a{color:var(--muted);text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:600}
+nav a:hover{color:#071226;background:linear-gradient(90deg,var(--accent1),var(--vip));}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:26px;align-items:center;margin-bottom:28px}
+.hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:16px;box-shadow:0 10px 40px rgba(2,6,23,0.6)}
+.hero h2{font-family:'Playfair Display',serif;margin:0 0 8px;font-size:28px}
+.hero p{margin:0 0 18px;color:var(--muted);line-height:1.6}
+.cta{display:flex;gap:12px}
+.btn{background:linear-gradient(90deg,var(--accent2),var(--accent1));border:none;padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px 18px;border-radius:10px;color:var(--muted);}
+
+.hero-visual{display:flex;flex-direction:column;gap:12px}
+.profile-card{background:var(--card);padding:18px;border-radius:14px;display:flex;gap:12px;align-items:center}
+.profile-card img{width:86px;height:86px;border-radius:10px;object-fit:cover;border:3px solid rgba(255,255,255,0.04)}
+.profile-card .meta{line-height:1}
+.meta h3{margin:0;font-size:16px}
+.meta p{margin:2px 0 0;color:var(--muted);font-size:13px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}
+.service{background:var(--glass);padding:14px;border-radius:12px}
+.service h4{margin:0 0 6px}
+.service p{margin:0;color:var(--muted);font-size:13px}
+
+/* portfolio */
+.section{margin-top:28px}
+.section h3{font-family:'Playfair Display',serif;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:10px;overflow:hidden;position:relative}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.card .caption{padding:8px 6px}
+.tag{display:inline-block;padding:6px 8px;border-radius:8px;font-size:12px;background:rgba(255,255,255,0.03)}
+.card:hover{transform:translateY(-6px);transition:all .25s ease}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.active{display:flex}
+.modal .inner{max-width:900px;width:100%;background:linear-gradient(180deg,#071028, #051021);padding:18px;border-radius:12px}
+.modal img{width:100%;height:auto;border-radius:8px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 320px;gap:14px}
+form{background:var(--card);padding:16px;border-radius:12px}
+label{display:block;font-size:13px;margin-bottom:6px}
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;font-size:14px}
+.small{font-size:13px;color:var(--muted);margin-top:8px}
+
+footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+
+/* responsive */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  header{flex-direction:column;align-items:flex-start}
+  nav{width:100%;overflow:auto}
+  .logo{width:64px;height:64px;font-size:22px}
+}
+
+/* VIP stamp */
+.vip{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,var(--vip),var(--accent1));color:#051125;font-weight:700}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MA</div>
+        <div>
+          <h1>مدثّر علی</h1>
+          <p>Graphic Designer — Pamphlets • Business Cards • Websites • Digital Marketing</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">خدمات</a>
+        <a href="#portfolio">نمونہ کام</a>
+        <a href="#pricing">قیمت</a>
+        <a href="#contact">رابطہ</a>
+      </nav>
+    </header><section class="hero">
+  <div class="hero-card">
+    <h2>پروفیشنل گرافک ڈیزائن — برانڈ کے لیے VIP اسٹائل</h2>
+    <p>میں مدثّر علی ہوں — پمپلیٹس، بزنس کارڈز، اسٹوڈنٹ کارڈز، ویب سائٹ اور ڈیجیٹل مارکیٹنگ میں ماہریت۔ آپ کے بزنس کے لیے مکمل برانڈنگ اور ڈیجیٹل حل فراہم کرتا ہوں۔</p>
+    <div class="cta">
+      <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">پروجیکٹ شروع کریں</button>
+      <button class="btn-outline" onclick="window.open('#portfolio','_self')">پورٹ فولیو دیکھیں</button>
+    </div>
+
+    <div class="services" id="services">
+      <div class="service">
+        <h4>پمپلیٹس / فلائر</h4>
+        <p>پروموشنل فلائرز جو توجہ کھینچیں — پرنٹ + ڈیجیٹل اسٹینڈرڈز کے ساتھ۔</p>
+      </div>
+      <div class="service">
+        <h4>بزنس کارڈز</h4>
+        <p>پریمیم بزنس کارڈز — دو طرفہ ڈیزائن، پری-پریس فائلز اور Bleed سیٹ اپ۔</p>
+      </div>
+      <div class="service">
+        <h4>اسٹوڈنٹ کارڈز</h4>
+        <p>سٹوڈنٹ کارڈز، ID templates، QR اور بارکوڈ شامل کر کے تیار۔</p>
+      </div>
+      <div class="service">
+        <h4>ویب + ڈیجیٹل مارکیٹنگ</h4>
+        <p>سادہ لینڈنگ پیجز اور سوشل میڈیا کمپین مینجمنٹ۔</p>
+      </div>
+    </div>
+
+  </div>
+
+  <aside class="hero-visual">
+    <div class="profile-card">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Mudassir Ali">
+      <div class="meta">
+        <h3>مدثّر علی</h3>
+        <p>Senior Graphic Designer • VIP Styling</p>
+        <div style="margin-top:6px"><span class="vip">VIP</span> <span style="margin-right:8px;color:var(--muted);font-size:13px">Availability: فوراً</span></div>
+      </div>
+    </div>
+
+    <div class="profile-card" style="flex-direction:column;align-items:flex-start">
+      <div style="width:100%" class="small"><strong>Quick Contact</strong></div>
+      <div style="display:flex;gap:8px;margin-top:8px;width:100%">
+        <a class="btn-outline" href="tel:+92XXXXXXXXXX">فون کریں</a>
+        <a class="btn" href="mailto:youremail@example.com">ای میل کریں</a>
+      </div>
+      <div style="margin-top:10px;color:var(--muted);font-size:13px">سوشل: Instagram / Facebook / WhatsApp</div>
+    </div>
+  </aside>
+</section>
+
+<section id="portfolio" class="section">
+  <h3>نمونہ کام</h3>
+  <div class="grid">
+    <!-- Sample items: replace src with your real images -->
+    <div class="card" data-title="Pamphlet — Food Fest" data-img="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="pamphlet">
+      <div class="caption"><div class="tag">پمپلیٹ</div><div style="margin-top:8px;font-weight:700">Food Fest Pamphlet</div></div>
+    </div>
+
+    <div class="card" data-title="Business Card — Minimal" data-img="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+      <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="business card">
+      <div class="caption"><div class="tag">بزنس کارڈ</div><div style="margin-top:8px;font-weight:700">Corporate Business Card</div></div>
+    </div>
+
+    <div class="card" data-title="Student ID — Bright" data-img="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+      <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="student card">
+      <div class="caption"><div class="tag">اسٹوڈنٹ کارڈ</div><div style="margin-top:8px;font-weight:700">University ID</div></div>
+    </div>
+
+    <div class="card" data-title="Website Mockup" data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="website">
+      <div class="caption"><div class="tag">ویب سائٹ</div><div style="margin-top:8px;font-weight:700">Landing Page Mockup</div></div>
+    </div>
+
+    <div class="card" data-title="Social Media Ad" data-img="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+      <img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="social ad">
+      <div class="caption"><div class="tag">ڈیجیٹل ایڈ</div><div style="margin-top:8px;font-weight:700">Instagram Ad</div></div>
+    </div>
+
+    <div class="card" data-title="Packaging Design" data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="packaging">
+      <div class="caption"><div class="tag">پیکیجنگ</div><div style="margin-top:8px;font-weight:700">Product Packaging</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- modal for preview -->
+<div id="modal" class="modal" role="dialog" aria-hidden="true">
+  <div class="inner">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <strong id="modalTitle"></strong>
+      <button onclick="closeModal()" style="background:transparent;border:none;color:var(--muted);font-weight:700;cursor:pointer">بند کریں ✕</button>
+    </div>
+    <img id="modalImg" src="" alt="preview">
+  </div>
+</div>
+
+<section id="pricing" class="section">
+  <h3>قیمت (نمونہ)</h3>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <div style="background:var(--card);padding:12px;border-radius:12px;width:240px">
+      <h4>بیسک</h4>
+      <p style="color:var(--muted);margin:6px 0">ایک پیج پمپلیٹ یا سادہ بزنس کارڈ</p>
+      <div style="font-weight:800;font-size:20px">₨ 2,500</div>
+    </div>
+    <div style="background:linear-gradient(90deg,var(--accent2),var(--accent1));padding:12px;border-radius:12px;width:240px;color:#051125">
+      <h4>پاپولر</h4>
+      <p style="margin:6px 0;">فل ڈیزائن پیکیج — پمپلیٹ + بزنس کارڈ + سوشل بینرز</p>
+      <div style="font-weight:800;font-size:20px">₨ 6,500</div>
+    </div>
+    <div style="background:var(--card);padding:12px;border-radius:12px;width:240px">
+      <h4>واہ</h4>
+      <p style="color:var(--muted);margin:6px 0">برانڈنگ + ویب لینڈنگ + 1 ماہ مینجمنٹ</p>
+      <div style="font-weight:800;font-size:20px">₨ 18,000</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h3>رابطہ کریں</h3>
+  <div class="contact">
+    <form id="contactForm" onsubmit="return submitForm(event)">
+      <label>نام</label>
+      <input id="name" required />
+      <label>ای میل / فون</label>
+      <input id="email" required />
+      <label>سروس</label>
+      <select id="service" style="width:100%;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04)">
+        <option>پمپلیٹ</option>
+        <option>بزنس کارڈ</option>
+        <option>اسٹوڈنٹ کارڈ</option>
+        <option>ویب سائٹ</option>
+        <option>ڈیجیٹل مارکیٹنگ</option>
+      </select>
+      <label>تفصیل</label>
+      <textarea id="message" rows="5" placeholder="پروجیکٹ کی شارٹ تفصیل"></textarea>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <button class="btn" type="submit">بھیجیں</button>
+        <button type="button" onclick="resetForm()" class="btn-outline">ری سیٹ</button>
+      </div>
+      <div class="small">نوٹ: یہ فارم جاوا سکرپٹ کے ذریعے صرف سیمولیٹڈ سبمِٹ کرے گا — اسے حقیقی ایپ میں کنیکٹ کرنے کے لیے backend چاہیے۔</div>
+    </form>
+
+    <aside style="background:var(--card);padding:16px;border-radius:12px">
+      <h4>فاسٹ سپورٹ</h4>
+      <p class="small">فون: +92 XXXXXXXXXX<br>ای میل: youremail@example.com</p>
+      <div style="margin-top:12px">
+        <strong>اسائن کریں</strong>
+        <p class="small">فیس بک اور انسٹاگرام پر ہمیں میسج کریں — ڈیزائن فائلز اور پریفرینس شیئر کریں۔</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Mudassir Ali — All rights reserved
+</footer>
+
+  </div>  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // portfolio modal logic
+    const cards = document.querySelectorAll('.card');
+    const modal = document.getElementById('modal');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+
+    cards.forEach(c=>{
+      c.addEventListener('click',()=>{
+        const img = c.dataset.img || c.querySelector('img').src;
+        const title = c.dataset.title || 'Preview';
+        modalImg.src = img;
+        modalTitle.textContent = title;
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden','false');
+      })
+    })
+    function closeModal(){
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden','true');
+    }
+    modal.addEventListener('click',(e)=>{ if(e.target===modal) closeModal(); })
+
+    // simple form simulation
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email){alert('براہِ کرم نام اور ای میل/فون درج کریں');return false}
+      // simulate sending
+      alert('شکریہ '+name+' — آپ کا پیغام موصول ہوا! ہم جلد رابطہ کریں گے۔');
+      resetForm();
+      return false;
+    }
+    function resetForm(){document.getElementById('contactForm').reset()}
+
+    // keyboard accessibility: close modal on ESC
+    document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeModal(); })
+  </script></body>
+</html>
